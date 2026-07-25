@@ -1,0 +1,28 @@
+# Local R environment
+.Rhistory
+.RData
+.Rproj.user/
+~$*
+
+# Dropbox sync artifacts
+.dropbox
+.dropbox.cache
+desktop.ini
+
+# Out-of-scope folders and scripts (not part of this pipeline/repo --
+# downstream manuscript statistical analysis, not the data-processing pipeline)
+/originals/
+/figures/
+/r_scripts/Community_adonis_pcoa.R
+/r_scripts/Diversity_aov_lmer.R
+/r_scripts/PD, FD.R
+
+# Externally-sourced datasets (fetched by r_scripts/00_download_external_data.R,
+# not redistributed here -- see README.md "Data sources" for citations/URLs)
+AMF/traits/trait references/MycoDB_version4.csv
+AMF/traits/trait references/TraitAM database.csv
+AMF/traits/trait references/DataRecord_1_CalculatedTraitMetrics_18Jun2024.csv
+AMF/traits/trait references/Odriozola et al 2026 supplement.xlsx
+
+# Copyrighted reference PDFs (cited in README.md / script comments, not redistributed)
+AMF/traits/trait references/*.pdf

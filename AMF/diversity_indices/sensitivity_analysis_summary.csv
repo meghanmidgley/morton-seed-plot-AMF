@@ -1,0 +1,7 @@
+check,spearman_r
+PD-SES null model (richness vs taxa.labels),0.9861325316503481
+MNTD-SES null model (richness vs taxa.labels),0.9826526234869778
+PD-SES topology (full vs <50%-support-collapsed tree),0.9694385816800338
+MNTD-SES topology (full vs <50%-support-collapsed tree),0.9196450081849911
+FDis trait set (full vs TraitAM-only core),0.7576295442143952
+FDis trait set (with vs without MycoDB growth-response),0.8771050184119402

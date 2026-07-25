@@ -1,0 +1,4 @@
+taxon_unit,stated_family,stated_genus,imputation_family,imputation_genus,evidence
+HF677944,Glomeraceae,Glomus,Paraglomeraceae,Paraglomus,"99% bootstrap support grouping with VTX00335/HG329714 (Paraglomeraceae) in AMF_phylogeny.nwk"
+HF678017,Claroideoglomeraceae,Claroideoglomus,Glomeraceae,Glomus,"92% bootstrap support grouping with VTX00222/HG976517 (Glomeraceae) in AMF_phylogeny.nwk"
+HF678022,Claroideoglomeraceae,Claroideoglomus,Glomeraceae,Glomus,"92% bootstrap support grouping with VTX00222/HG976517 (Glomeraceae) in AMF_phylogeny.nwk"

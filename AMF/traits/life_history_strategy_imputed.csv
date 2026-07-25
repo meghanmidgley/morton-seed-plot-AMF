@@ -1,0 +1,43 @@
+taxon_unit,imputed_life_history_strategy,method,detail
+Archaeospora_Hernandez-Hernandez17_Geo2,strong_edaphophilic,genus_mode,Archaeospora: 73% of 11 VT
+Archaeospora_Mueller15_otu19,strong_edaphophilic,genus_mode,Archaeospora: 73% of 11 VT
+Archaeospora_Yoshimura13b_Arch1,strong_edaphophilic,genus_mode,Archaeospora: 73% of 11 VT
+LN907008,strong_edaphophilic,genus_mode,Archaeospora: 73% of 11 VT
+Diversispora_Kohout14_Div/MOTU-7,strong_edaphophilic,genus_mode,Diversispora: 92% of 13 VT
+Diversispora_Varela-Cervero15_BD1,strong_edaphophilic,genus_mode,Diversispora: 92% of 13 VT
+Diversispora_Varela-Cervero15_BD4,strong_edaphophilic,genus_mode,Diversispora: 92% of 13 VT
+Diversispora_Yoshimura13a_Div1,strong_edaphophilic,genus_mode,Diversispora: 92% of 13 VT
+Diversispora_Yoshimura13b_Div1,strong_edaphophilic,genus_mode,Diversispora: 92% of 13 VT
+AB695056,strong_edaphophilic,genus_mode,Claroideoglomus: 75% of 12 VT
+Claroideoglomus_Mueller15_otu38,strong_edaphophilic,genus_mode,Claroideoglomus: 75% of 12 VT
+Claroideoglomus_Mueller15_otu9,strong_edaphophilic,genus_mode,Claroideoglomus: 75% of 12 VT
+Claroideoglomus_Yoshimura13b_Glo17,strong_edaphophilic,genus_mode,Claroideoglomus: 75% of 12 VT
+HF678027,strong_edaphophilic,genus_mode,Claroideoglomus: 75% of 12 VT
+KF386319,strong_edaphophilic,genus_mode,Claroideoglomus: 75% of 12 VT
+JQ864330,strong_edaphophilic,genus_mode,Scutellospora: 71% of 7 VT
+HF678017,strong_edaphophilic,phylo_neighbor,"node support 77%, 1 neighbor(s); genus 'Glomus' unreliable (30% of 220 VT)"
+HF678022,strong_edaphophilic,phylo_neighbor,"node support 77%, 1 neighbor(s); genus 'Glomus' unreliable (30% of 220 VT)"
+AB747040,strong_edaphophilic,phylo_neighbor,"node support 99%, 39 neighbor(s); genus 'Glomus' unreliable (30% of 220 VT)"
+FR716561,moderate_rhizophilic,phylo_neighbor,"node support 83%, 2 neighbor(s); genus 'Glomus' unreliable (30% of 220 VT)"
+Glomus_Mueller15_otu32,strong_edaphophilic,phylo_neighbor,"node support 99%, 75 neighbor(s); genus 'Glomus' unreliable (30% of 220 VT)"
+Glomus_Obase13_Clade_B,strong_edaphophilic,phylo_neighbor,"node support 99%, 27 neighbor(s); genus 'Glomus' unreliable (30% of 220 VT)"
+Glomus_Varela-Cervero15_BG9,strong_edaphophilic,phylo_neighbor,"node support 99%, 27 neighbor(s); genus 'Glomus' unreliable (30% of 220 VT)"
+Glomus_Yoshimura13a_Glo6,strong_edaphophilic,phylo_neighbor,"node support 84%, 1 neighbor(s); genus 'Glomus' unreliable (30% of 220 VT)"
+Glomus_Yoshimura13a_Glo8,strong_edaphophilic,phylo_neighbor,"node support 80%, 9 neighbor(s); genus 'Glomus' unreliable (30% of 220 VT)"
+Glomus_Yoshimura13b_Glo12,strong_edaphophilic,phylo_neighbor,"node support 82%, 1 neighbor(s); genus 'Glomus' unreliable (30% of 220 VT)"
+Glomus_Yoshimura13b_Glo14,strong_rhizophilic,phylo_neighbor,"node support 99%, 2 neighbor(s); genus 'Glomus' unreliable (30% of 220 VT)"
+Glomus_Yoshimura13b_Glo5,moderate_edaphophilic,phylo_neighbor,"node support 79%, 1 neighbor(s); genus 'Glomus' unreliable (30% of 220 VT)"
+HF678084,strong_rhizophilic,phylo_neighbor,"node support 90%, 1 neighbor(s); genus 'Glomus' unreliable (30% of 220 VT)"
+HG969448,strong_edaphophilic,phylo_neighbor,"node support 80%, 9 neighbor(s); genus 'Glomus' unreliable (30% of 220 VT)"
+HG976517,strong_edaphophilic,phylo_neighbor,"node support 77%, 1 neighbor(s); genus 'Glomus' unreliable (30% of 220 VT)"
+JQ864325,strong_rhizophilic,phylo_neighbor,"node support 99%, 1 neighbor(s); genus 'Glomus' unreliable (30% of 220 VT)"
+LN890587,moderate_edaphophilic,phylo_neighbor,"node support 78%, 1 neighbor(s); genus 'Glomus' unreliable (30% of 220 VT)"
+LN890597,strong_edaphophilic,phylo_neighbor,"node support 88%, 1 neighbor(s); genus 'Glomus' unreliable (30% of 220 VT)"
+LN890599,moderate_rhizophilic,phylo_neighbor,"node support 83%, 2 neighbor(s); genus 'Glomus' unreliable (30% of 220 VT)"
+LT217214,strong_edaphophilic,phylo_neighbor,"node support 99%, 75 neighbor(s); genus 'Glomus' unreliable (30% of 220 VT)"
+HF677944,strong_edaphophilic,genus_mode,Paraglomus: 100% of 11 VT
+AB695049,strong_edaphophilic,genus_mode,Paraglomus: 100% of 11 VT
+HG329714,strong_edaphophilic,genus_mode,Paraglomus: 100% of 11 VT
+KF386269,strong_edaphophilic,genus_mode,Paraglomus: 100% of 11 VT
+Paraglomus_Hernandez-Hernandez17_Pa,strong_edaphophilic,genus_mode,Paraglomus: 100% of 11 VT
+VTX00001,strong_edaphophilic,genus_mode,Paraglomus: 100% of 11 VT
