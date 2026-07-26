@@ -69,7 +69,7 @@ stopifnot(!anyNA(families))                # every tip must have found a family 
 
 fam_levels <- sort(unique(families))  # the distinct family names present, alphabetically
 palette <- setNames(
-  c("#1b9e77", "#d95f02", "#7570b3", "#e7298a", "#66a61e", "#e6ab02", "#a6761d", "#666666"),  # 8 distinct colors
+  c("#E69F00", "#56B4E9", "#009E73", "#F0E442", "#0072B2", "#D55E00", "#CC79A7", "#000000"),  # 8 distinct colors
   fam_levels                                                                                    # one assigned to each family
 )
 tip_colors <- palette[families]  # look up each tip's assigned color, in tip order
