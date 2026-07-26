@@ -59,7 +59,7 @@ stopifnot(setequal(seed_species_cols, setdiff(species_cols, "BAPAUS")))
 seed_2016 <- matrix_raw %>%
   filter(type == "Seed") %>%
   select(plot, all_of(seed_species_cols)) %>%
-  rename(`Plot ID` = plot)
+  dplyr::rename(`Plot ID` = plot)  # dplyr:: needed in case Biostrings/S4Vectors is loaded elsewhere in the session
 
 n_seeded <- seed_2016 %>% select(all_of(seed_species_cols)) %>% rowSums()
 stopifnot(all(n_seeded == 15))  # every seed plot has exactly 15 seeded species

@@ -31,7 +31,9 @@ SYNONYM_OVERRIDES <- c(
 # Code 13 is overridden to avg 97.5 (range 95–100) as specified.
 build_cc_key <- function(cc_key_file) {
   raw <- read_excel(cc_key_file, sheet = "CC Key", col_names = FALSE) %>%
-    slice(-1) %>%
+    dplyr::slice(-1) %>%  # dplyr:: needed: if Biostrings/S4Vectors is loaded elsewhere in the
+                           # session (e.g. an AMF processing script run earlier), it defines its
+                           # own slice() generic for Rle objects that would otherwise shadow this
     select(2, 3, 4) %>%
     set_names(c("low_pct", "high_pct", "cc_code")) %>%
     mutate(
@@ -360,7 +362,7 @@ process_seed_sheet <- function(
   all_species_cols <- c(species_cols, "BAPAUS")
 
   output <- seed_plot_data %>%
-    rename(`Plot ID` = plot_id) %>%
+    dplyr::rename(`Plot ID` = plot_id) %>%  # dplyr:: needed in case Biostrings/S4Vectors is loaded elsewhere in the session
     select(`Plot ID`, all_of(all_species_cols)) %>%
     arrange(`Plot ID`)
 
@@ -514,7 +516,7 @@ process_seed_sheet_new <- function(
   all_species_cols <- c(species_cols, "BAPAUS")
 
   output <- seed_plot_data %>%
-    rename(`Plot ID` = plot_id) %>%
+    dplyr::rename(`Plot ID` = plot_id) %>%  # dplyr:: needed in case Biostrings/S4Vectors is loaded elsewhere in the session
     select(`Plot ID`, all_of(all_species_cols)) %>%
     arrange(`Plot ID`)
 
